@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockbuster Video - Catálogo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado-fijo">
+        <div class="marca">
+            <span class="nombre-marca">BLOCKBUSTER VIDEO</span>
+        </div>
+
+        <nav class="navegacion" aria-label="Menú principal">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html" class="activo">Catálogo</a>
+            <a href="contacto.html">Reservar</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="seccion-bloque">
+            <h1>Catálogo de Películas</h1>
+            <p>Filtra los títulos disponibles según su categoría:</p>
+
+            <div class="filtros">
+                <button type="button" class="btn-filtro activo-filtro" data-categoria="todos">Todos</button>
+                <button type="button" class="btn-filtro" data-categoria="scifi">Ciencia Ficción</button>
+                <button type="button" class="btn-filtro" data-categoria="drama">Drama / Suspenso</button>
+            </div>
+
+            <div class="grid-peliculas">
+                <article class="tarjeta-pelicula" data-categoria="scifi">
+                    <img src="img/pelicula1.jpg" alt="Póster de Interstellar">
+                    <h3>Interestelar</h3>
+                    <p><strong>Género:</strong> Ciencia Ficción</p>
+                    <p><strong>Año:</strong> 2014 | <strong>Alquiler:</strong> $2.50</p>
+                </article>
+
+                <article class="tarjeta-pelicula" data-categoria="drama">
+                    <img src="img/pelicula1.jpg" alt="Póster de Se7en">
+                    <h3>Se7en</h3>
+                    <p><strong>Género:</strong> Drama / Suspenso</p>
+                    <p><strong>Año:</strong> 1995 | <strong>Alquiler:</strong> $2.00</p>
+                </article>
+
+                <article class="tarjeta-pelicula" data-categoria="scifi">
+                    <img src="img/pelicula1.jpg" alt="Póster de Matrix">
+                    <h3>Matrix</h3>
+                    <p><strong>Género:</strong> Ciencia Ficción</p>
+                    <p><strong>Año:</strong> 1999 | <strong>Alquiler:</strong> $2.00</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion-bloque">
+            <h2>Tarifas de Alquiler</h2>
+            <table class="tabla-tarifas">
+                <thead>
+                    <tr>
+                        <th>Tipo de Título</th>
+                        <th>Días Incluidos</th>
+                        <th>Tarifa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Clásicos del Cine</td>
+                        <td>5 días</td>
+                        <td>$2.00</td>
+                    </tr>
+                    <tr>
+                        <td>Estrenos Destacados</td>
+                        <td>2 días</td>
+                        <td>$2.50</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>Blockbuster Video - Proyecto Desarrollo de Aplicaciones Web | Javier Sebastián Mora Basurto</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

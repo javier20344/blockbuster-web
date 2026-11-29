@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockbuster Video - Reservar Película</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado-fijo">
+        <div class="marca">
+            <span class="nombre-marca">BLOCKBUSTER VIDEO</span>
+        </div>
+
+        <nav class="navegacion" aria-label="Menú principal">
+            <a href="index.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="contacto.html" class="activo">Reservar</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="seccion-bloque">
+            <h1>Reserva o Contacto</h1>
+            <p>Completa el formulario para solicitar la reserva de una película o enviar un mensaje.</p>
+
+            <form id="form-reserva" class="formulario" novalidate>
+                <div class="campo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Javier Mora">
+                    <small class="mensaje-error" id="error-nombre"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+                    <small class="mensaje-error" id="error-correo"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="pelicula">Película a reservar:</label>
+                    <input type="text" id="pelicula" name="pelicula" placeholder="Ej. Interestelar">
+                    <small class="mensaje-error" id="error-pelicula"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Indica fecha de retiro o comentario..."></textarea>
+                    <small class="mensaje-error" id="error-mensaje"></small>
+                </div>
+
+                <button type="submit" class="btn-primario">Enviar Solicitud</button>
+            </form>
+
+            <div id="confirmacion-envio" class="alerta-exito" hidden></div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>Blockbuster Video - Proyecto Desarrollo de Aplicaciones Web | Javier Sebastián Mora Basurto</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
